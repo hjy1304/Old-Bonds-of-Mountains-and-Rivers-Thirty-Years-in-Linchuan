@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山河旧契 · 临川三十年</title>
+<style>
+:root{--paper:#f6f1e4;--ink:#203a36;--sub:#58675f;--red:#a33c29;--green:#185e55;--line:#d5cebb;--gold:#956c2a;--song:'Songti SC','Noto Serif CJK SC','STSong','SimSun',serif}
+*{box-sizing:border-box}
+body{margin:0;background:#e8e3d5;color:var(--ink);font:15px/1.58 'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',sans-serif;background-image:radial-gradient(ellipse at 35% 0%,#faf8ee 0%,transparent 85%),repeating-linear-gradient(0deg,#203a3602 0 1px,transparent 1px 4px);min-height:100vh}
+body::before{display:block;height:5px;background:#214641;content:""}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+button:focus-visible,summary:focus-visible{outline:3px solid #bc7e39;outline-offset:3px}
+button:disabled{opacity:.47;cursor:default}button:not(:disabled){transition:background .12s,color .12s,border-color .12s}
+h1,h2,h3,p{margin:0}h1,h2,h3,.literary{font-family:var(--song);font-weight:bold}
+main{width:min(1176px,94vw);margin:auto;padding-bottom:24px}
+header,.row,.line,.top,.tools,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:17px 0 14px;border-bottom:1px solid #a1ab9b}
+h1{letter-spacing:.11em;font-size:28px;line-height:1.35;white-space:nowrap}.brand .subtitle{font-size:16px;letter-spacing:.14em;color:var(--sub);border-left:1px solid #bbb9a9;padding-left:16px;font-family:var(--song);font-weight:bold}
+.stamp{font:700 14px/1 var(--song);padding:3px;background:var(--red);color:#fff5db;box-shadow:inset 0 0 0 2px var(--red),inset 0 0 0 3px #f6e8c4;display:grid;place-items:center;height:39px;width:38px;transform:rotate(-4deg);letter-spacing:.05em}
+.tools{gap:7px;flex-wrap:wrap}
+.tools button,.minor{border:1px solid #babaac;padding:6px 12px;border-radius:4px;font-size:13px;background:#faf9f033}
+.tools button:hover:enabled,.minor:hover:enabled{background:#fffaf1;border-color:var(--ink)}.tools button:last-child{border-color:transparent}
+#years{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin:14px 0 18px}
+.year{padding:8px 10px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:13px;border-bottom:2px solid #c5c7b9;color:#657164}.year b{font-size:14px;color:var(--ink);font-weight:600}
+.year.active{background:var(--ink);border-color:var(--ink);color:#e3e0ce;border-radius:3px 3px 0 0}.year.active b{color:#fff5de}.year.done{border-color:var(--green)}.year.end:not(.active){border-color:#ac7358;color:#92503f}.year.done b::before{content:'✓ ';color:var(--green)}
+.layout{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+.pane{background:var(--paper);border:1px solid #bebfae;box-shadow:0 6px 17px #31291509;border-radius:7px;overflow:hidden}
+.kicker{color:var(--red);font-weight:600;letter-spacing:.11em;font-size:12px}
+#lead{padding:19px 23px 15px;background:#fcf9ee}
+h2{font-size:29px;line-height:1.38;letter-spacing:.035em;margin:3px 0 7px}
+#lead p,.prose{font-size:14px;line-height:1.7;color:#43554d}
+.map{position:relative;background:#ebe5cf;isolation:isolate;border-block:1px solid #c7c6ad}
+.map>svg{display:block;width:100%;height:auto}
+.map text{font:700 16px var(--song);fill:#293c31;letter-spacing:.1em;paint-order:stroke;stroke:#f0ead4;stroke-linejoin:round;stroke-width:5px}
+.map text.light{font-size:13px;fill:#3c5c51;font-family:'Microsoft YaHei',sans-serif;letter-spacing:.05em;font-weight:500}
+.map text.sea{fill:#447c76;stroke:#d3e3d8;letter-spacing:.6em}
+.ledger,.shipbox{padding:15px 22px}.shipbox{background:#fbf8ed;border-bottom:1px solid var(--line)}
+.row h3{font-size:18px}.small{font-size:13px;color:var(--sub)}.cr{color:var(--red)}.em{color:var(--green)}
+.boats{display:flex;gap:4px;margin:11px 0 9px}.boats div{flex:1;text-align:center;border-radius:3px;line-height:26px;font-size:12px;font-weight:600;border:1px solid transparent;white-space:nowrap;overflow:hidden}
+.s0{background:#eadbbb;color:#72511e}.s1{background:#cfdfd1;color:#254e43}.s2{background:#cedfe4;color:#245665}.boats .s3{color:#98503a;background:#faede0;border-color:#c89176;border-style:dashed}
+.expl{font-size:13px;color:var(--sub);line-height:1.66}
+.ledger{padding-bottom:18px}.ledger .row{margin-bottom:10px}.metricbox{display:grid;grid-template-columns:repeat(3,1fr);gap:9px 0}
+.metric{padding-left:14px;border-left:1px solid var(--line);line-height:1.3}
+.metric:nth-child(3n+1){border-left:0;padding:0}
+.metric span{font-size:13px;color:#506159;display:block;margin-bottom:4px}.metric b{font:600 23px/1.15 Georgia,serif;font-variant-numeric:tabular-nums}.metric i{font:normal 16px Georgia,serif;color:#83847b;margin:0 8px}
+.metric .change{color:var(--green)}.metric .warn{color:var(--red)}
+#act{padding:19px 21px;background:#fcf9ef}
+.num{flex:none;font:700 14px var(--song);padding:4px 6px;background:#e3e6d9;color:#27524b;border:1px solid #bbc6b5;border-radius:3px;}
+.top{justify-content:flex-start;margin-bottom:11px;gap:9px}
+.top h3{font-size:19px;line-height:1.3;letter-spacing:.035em}
+.top .small{margin-left:auto;text-align:right}.top2{margin-top:19px;border-top:1px solid var(--line);padding-top:16px}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.card{padding:11px 13px;border:1px solid #cecebd;background:#f9f5e9;border-radius:5px;text-align:left;overflow-wrap:anywhere;position:relative}
+.card:enabled:hover{border-color:#71998c;background:#f3f3e5}
+.card[aria-pressed=true],.card[aria-pressed=true]:enabled:hover{background:#e4ede2;border-color:#296658;box-shadow:inset 0 0 0 1px #296658}
+.card strong{font-size:15px;font-weight:600;display:block}.card small{display:block;color:#55645c;font-size:13px;line-height:1.5;margin-top:3px}
+.card[aria-pressed=true] strong{color:#104c42}
+.radio{display:inline-block;vertical-align:1px;width:10px;height:10px;border:1px solid #929885;border-radius:50%;margin-right:7px}.card[aria-pressed=true] .radio{background:var(--green);box-shadow:inset 0 0 0 2px #e4ede2;border-color:var(--green)}
+#edicts .card{padding:9px 12px}.fee{float:right;font-weight:500;font-size:13px;color:#795823}.note{background:#f0eddd;border-left:3px solid #91845b;padding:11px 14px;font-size:13px;color:#464e40;line-height:1.65;margin:15px 0 13px}.note.danger{background:#f7e6d9;color:#933627;border-color:#ac4b34}
+.note b{color:inherit}.cta{display:block;padding:12px 16px;border-radius:4px;font-weight:600;background:#194f47;letter-spacing:.09em;color:#fff8e3;text-align:center;width:100%}
+.cta:hover:enabled{background:#0b3933}.cta.red{background:#933627}
+#basis{margin:11px 0 0;font-size:13px;line-height:1.65;color:#56665d}
+footer{font-size:13px;color:#43584e;border-top:1px solid #bec2b3;margin-top:18px;padding:13px 0 0;display:flex;gap:16px;justify-content:space-between}
+footer button{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+dialog{width:min(680px,92vw);max-height:85vh;max-height:85dvh;overflow:auto;padding:0;border:1px solid #a5a894;border-radius:8px;background:#fcf9ef;color:var(--ink);box-shadow:0 18px 60px #101e1840}dialog::backdrop{background:#0b2421a8}
+dialog>.row{position:sticky;top:0;padding:15px 24px;background:#f3eee0;border-bottom:1px solid #c8c9b9;z-index:1}dialog .row h3{font-size:21px}#dc{padding:5px 24px 25px}#dc p{margin:10px 0;line-height:1.8;font-size:14px}#dc h3{font-size:17px;margin-top:17px;color:var(--red)}
+.record{border-top:1px solid var(--line);padding:11px 0}.record:first-child{border:0}.record .row,.record p{font-size:14px}#dc .record p{margin:4px 0}.record .minor{font-size:12px;white-space:nowrap}
+.verdict{border-top:3px double #9eac9f;padding:12px 0 3px;margin-top:14px}.verdict h3{font-size:19px;margin-bottom:8px}.bigdim{font:600 34px Georgia,serif;margin:0 5px 0 0}.outcome{padding:14px 16px;background:#e5ecdf;border-radius:4px;margin:15px 0}.outcome strong{display:block;font-family:var(--song);font-size:20px;margin-bottom:5px}
+.replay{display:flex;gap:8px;margin:14px 0 0}.replay button{flex:1}
+@media(min-width:961px) and (max-height:820px){main{width:min(1110px,94vw)}header{padding:11px 0}#years{margin:9px 0 11px}.year{padding:6px 11px}#lead{padding:12px 19px 10px}h2{font-size:26px}#act,.ledger,.shipbox{padding:13px 17px}.card{padding:8px 12px}#edicts .card{padding:7px 10px}.top2{margin-top:13px;padding-top:11px}.top{margin-bottom:8px}.note{margin:10px 0}.map>svg{max-height:202px}.metricbox{gap:6px 0}.ledger .row{margin-bottom:7px}}
+@media(max-width:960px){main{width:min(680px,94vw)}.layout{grid-template-columns:1fr;gap:14px}.year{flex-direction:column;gap:1px;padding:6px 3px}.brand .subtitle{display:none}.tools{gap:4px}.tools button{padding:5px 9px}.top2{margin-top:15px}footer{flex-wrap:wrap;gap:8px}}
+@media(max-width:540px){header{padding:11px 0;gap:5px}h1{font-size:20px;letter-spacing:.04em}.stamp{font-size:10px;width:27px;height:30px;padding:3px}.brand{gap:6px}.tools{gap:0}.tools button{border:0;padding:5px 6px;font-size:12px}#years{margin:10px 0}.year b{font-size:12px}.year{font-size:11px}#lead,.ledger,.shipbox,#act{padding:13px 14px}.metric{padding-left:10px}.metric i{margin:0 4px}.metric b{font-size:20px}h2{font-size:23px}.card,#edicts .card{padding:9px 9px}.card strong{font-size:14px}.card small,.fee{font-size:12px}.top h3,.row h3{font-size:17px}.boats{gap:2px}.boats div{line-height:23px}.top .small,.row .small{font-size:12px}.card .radio{margin-right:4px}.map text.light{font-size:16px}.map text{font-size:19px}.top .small{max-width:110px;font-size:11px}.top .small b{white-space:nowrap}dialog>.row{padding:13px}#dc{padding:3px 15px 18px}}
+@media(max-width:374px){.stamp{display:none}.top{gap:6px}.radio{display:none}.layout .row .small{font-size:11px}.metric i{margin:0 2px}.options{gap:5px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><div class="stamp" aria-hidden="true">臨川<br>之印</div><h1>山河旧契</h1><span class="subtitle">临川三十年</span></div>
+  <div class="tools"><button id="help">章程</button><button id="history">旧诏</button><button id="undo">撤回</button><button id="reset">重开</button></div>
+</header>
+<div id="years" aria-label="历期粮运需求"></div>
+<div class="layout">
+<section class="pane">
+<div id="lead"></div>
+<div class="map">
+<svg viewBox="0 0 600 235" role="img" aria-label="临川漕运示意图。上仓向临川运粮，南埠船帮可供世席，东南越港可提供外船。">
+<defs>
+ <linearGradient id="water" x2=".8" y2=".4"><stop stop-color="#9fbdb2"/><stop offset="1" stop-color="#b2cabe"/></linearGradient>
+ <linearGradient id="hill" x1="0" y1="0" x2=".2" y2=".9"><stop stop-color="#708e7b"/><stop offset="1" stop-color="#cad0ac" stop-opacity=".35"/></linearGradient>
+ <pattern id="waves" width="27" height="13" patternUnits="userSpaceOnUse"><path d="M0 7 Q7 2 14 7 T27 7" stroke="#688e83" stroke-width=".8" fill="none" opacity=".4"/></pattern>
+ <pattern id="fields" width="29" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-19)"><rect width="27" height="12" rx="1" fill="#c7bc8a" opacity=".45"/><path d="M0 4h27M0 8h27" stroke="#8f9563" opacity=".36" stroke-width=".65"/></pattern>
+ <path id="coast" d="M467 -3q-18 24 15 30t26 20q1 8-37 11t-11 16q40 16 9 26l-40 14q-18 10 3 21t-8 11l-36 6q-22 10 3 21l24 11q16 10-7 19t-17 35H602V-3Z"/>
+ <path id="river" d="M-10 50C63 89 63 124 135 119S239 58 309 90S348 159 477 138"/>
+ <g id="mount">
+ <path d="M-43 2Q-22 -11 -14 -30L-6 -36L0 -51L6 -44L15 -24L25 -18L30 -9L45 0" fill="url(#hill)" stroke="#738a72" stroke-width="1.05"/>
+ <path d="M-34 -3L-11 -24L0 -51L-3 -35L-7 -20L-21 -6M0 -42L3 -22L-5 -7M3 -45L10 -23L25 -8M13 -25L18 -13L29 -5M-2 -31L1 -24M-13 -17L-20 -10M-5 -17L-13 -6" stroke="#5f7c66" opacity=".68" stroke-width="1.15" fill="none"/>
+ </g>
+ <g id="range"><use href="#mount" transform="translate(-25 4) scale(.74)"/><use href="#mount" transform="translate(30 5) scale(.8)"/><use href="#mount"/><use href="#mount" transform="translate(24 11) scale(.45)"/></g>
+ <g id="tree" stroke="#566e51" stroke-width="1"><path d="M0 0V-13" /><path d="M-5 -4L-2 -8H-4L0 -17L4 -8H2L5 -4Z" fill="#688064"/></g>
+ <g id="grove"><use href="#tree" x="9" y="2"/><use href="#tree" x="0" y="-2"/><use href="#tree" x="-6" y="4"/><use href="#tree" x="4" y="5"/></g>
+ <g id="house" stroke="#5e5540" stroke-width="1.1" stroke-linejoin="round"><path d="M-10 0v-12h20V0Z" fill="#e3cb98"/><path d="M-3 0v-8h6v8" fill="#796449"/><path d="M-15 -10q7 -4 10 -10h10q4 6 10 10q-15 2-30 0" fill="#405f51"/><path d="M-12 -12Q0 -10 12 -12" fill="none" stroke="#e3d3ab"/></g>
+ <g id="town"><use href="#house" x="-13" y="-3"/><use href="#house" x="14" y="-3"/><use href="#house" transform="translate(0 3) scale(1.24)"/><use href="#house" transform="translate(0 -12) scale(.82)"/><path d="M-28 6h56m-52 4h45" stroke="#8f7b4c"/></g>
+ <g id="boat" stroke="#4d5e4d" stroke-width="1.25" stroke-linejoin="round"><path d="M-14 0q15 3 27 -2l-6 7h-14Z" fill="#92573a"/><path d="M0 1v-21m1 2 10 14H1Zm-2 2h-10l10-12Z" fill="#fff6d9"/><path d="M-13 8H7m-4 3h10" stroke-width=".75" opacity=".65"/></g>
+</defs>
+<rect width="600" height="235" fill="#efe9d4"/>
+<path d="M-5 122Q63 181 136 146L192 133 211 189 96 225 22 193Z M204 57Q240 16 301 27L323 45 281 60 244 56Z M332 193l51-22 30 43-63 25Z" fill="url(#fields)"/>
+<use href="#range" transform="translate(37 43) scale(1.3)"/><use href="#range" transform="translate(167 33) scale(1.12)"/><use href="#range" transform="translate(371 25) scale(1.3)"/>
+<use href="#range" transform="translate(28 226) scale(1.2)"/><use href="#range" transform="translate(300 229) scale(1.1)"/>
+<use href="#grove" x="205" y="59"/><use href="#grove" x="41" y="143"/><use href="#grove" x="55" y="150"/><use href="#grove" x="288" y="135"/><use href="#grove" x="428" y="46"/><use href="#grove" x="139" y="205"/><use href="#grove" x="155" y="212"/>
+<path d="M-4 172C90 151 160 204 221 167S280 91 320 92M130 -2Q140 62 246 75" fill="none" stroke="#97afa5" stroke-width="7"/>
+<use href="#river" stroke-width="42" stroke="#759e95" fill="none"/><use href="#river" stroke-width="39" stroke="url(#water)" fill="none"/>
+<use href="#coast" fill="url(#water)" stroke="#7d9f8d" stroke-width="1.3"/><use href="#coast" fill="url(#waves)"/><use href="#river" stroke-width="39" stroke="url(#waves)" fill="none"/>
+<path d="M600 146C566 151 558 164 518 161Q473 158 473 186T450 238H600Z" fill="#efe9d4" stroke="#7d9f8d" stroke-width="1.3"/>
+<use href="#range" transform="translate(579 221) scale(.78)"/>
+<path d="M88 114C194 146 226 26 347 111" fill="none" stroke="#245e50" stroke-width="2.4" stroke-dasharray="6,4"/>
+<path id="guildpath" d="M200 182Q270 141 300 107T358 118" fill="none" stroke="#98602d" stroke-width="2.7" stroke-dasharray="5 4"/>
+<path id="seapath" d="M521 151Q509 108 448 129T365 121" fill="none" stroke="#9a4127" stroke-width="2.7" stroke-dasharray="5 4"/>
+<use href="#boat" x="163" y="118"/><use href="#boat" x="259" y="78"/><use id="gboat" href="#boat" x="248" y="148"/><use id="sboat" href="#boat" x="456" y="132"/>
+<use href="#town" x="93" y="84"/><use href="#town" x="363" y="89"/><use href="#town" x="193" y="162"/><use href="#town" x="510" y="198"/>
+<path d="M385 76V33l19 6-19 7" fill="#a23e2e" stroke="#7c3c2d"/>
+<text x="93" y="42" text-anchor="middle">上仓</text><text x="350" y="46" text-anchor="middle">临川</text>
+<text x="192" y="189" text-anchor="middle">南埠</text><text x="513" y="226" text-anchor="middle">越港</text>
+<text x="547" y="50" class="sea">东</text><text x="547" y="77" class="sea">海</text>
+<text id="court" x="351" y="171" text-anchor="middle" class="light">澜廷断案</text>
+<text id="mwest" x="92" y="153" text-anchor="middle" class="light"></text>
+<text id="msouth" x="193" y="211" text-anchor="middle" class="light"></text>
+<text id="meast" x="517" y="104" text-anchor="middle" class="light"></text>
+</svg>
+</div>
+<div class="shipbox" id="ship"></div>
+<div class="ledger" id="books" aria-live="polite"></div>
+</section>
+<section class="pane" id="act"></section>
+</div>
+<footer><span>交接考验　·　第 31 年封江，旧约照付。靠原有船队和城仓供足 12 船，岸户余粮至少 5。</span><button id="trace">查看推演口径 ↗</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="dt"><div class="row"><h3 id="dt">章程</h3><button class="minor" id="close">关闭 ×</button></div><div id="dc"></div></dialog>
+<script>
+'use strict';
+
+(()=>{
+const need=[10,9,12,10,11,12,12];
+const init=()=>({i:0,t:5,r:9,g:3,h:0,f:2,w:0});
+const govt=4, floorR=5, threshold=6;
+function port(s,exam=false){
+  const n=need[s.i], a=s.w>=threshold, extra=(!exam&&a)?2:0, tax=5+extra,
+      h=Math.min(s.h,n), p=Math.min(govt,n-h),
+      f=Math.min(s.f,n-p-h,s.t+tax), gap=n-h-p-f;
+  return {n,h,p,f,tax,extra,gap,t:s.t+tax-f,a};
+}
+function policy(s,m){
+  const b=port(s), k=b.gap, z=m===0?k:0,y=m===1?k:0,x=m===2?k:0,d=m===3?k:0,
+    h=s.h+z,w=s.w+y,r0=s.r+2-h-2*x-(b.a?1:0);
+  return {b,z,y,x,d,h,w,r0};
+}
+function acts(q,s){
+ const n=Math.min(2,s.h), l=Math.min(4,s.w);
+ return [
+  ['办船学',4,'下期散船增加 2 艘',true],
+  ['赎旧席',2*n,n?'赎 '+n+' 席，1 户转散运':'上期尚无旧席',n>0],
+  ['重议外契',3,l?'收回 '+l+' 份旧约':'上期尚无外契',l>0],
+  ['减免岸赋',3,'岸户余粮加 4，至多 14',q.r0<14],
+  ['补足城仓',3,'储粮加 2，至多 6',s.g>=q.d&&s.g-q.d<6],
+  ['留银待用',0,'结余转入下期',true]
+ ];
+}
+function step(s,m,u){
+ const q=policy(s,m),{b,h,w,r0,d}=q,[,fee,,valid]=acts(q,s)[u];
+ if(!valid||b.t<fee) return null;
+ const r=Math.min(14,r0+(u===3?4:0)),t=b.t-fee,g=Math.min(6,s.g-d+(u===4?2:0)),
+      hungry=r<floorR?1:0,idle=(s.f-b.f>=2?1:0),out=Math.min(hungry+idle,s.f),
+      f=s.f-out+(u===0?2:u===1?1:0),
+      next={i:s.i+1,t,r,g,h:u===1?h-Math.min(2,s.h):h,f,w:u===2?w-Math.min(4,s.w):w};
+ const fail=g<0?'grain':r<=0?'bank':'';
+ return {q,fee,out,hungry,idle,next,fail};
+}
+function assess(s){
+ const b=port(s,true),free=Math.min(s.f,need[6]-govt,s.t+b.tax);
+ const store=Math.min(s.g,b.gap),deliv=b.n-b.gap+store,
+    r=Math.min(14,s.r+2-s.h-(b.a?1:0)),independent=Math.min(12,govt+free+s.g);
+ const pass=deliv===12&&r>=floorR;
+ const type=!pass?(deliv<12?'缺粮':'离散'):(b.a?'共治':s.h>=4?'漕商':'自主');
+ return {b,store,deliv,r,independent,pass,type};
+}
+
+
+const id=x=>document.getElementById(x), dock=["许世席","借越船","征民役","动城仓"];
+const years=["元年","六年","十一年","十六年","廿一年","廿六年","卅一年"],era=["废牌之后","旧人新约","水浅船迟","两代交班","商路东移","最后一诏","封江验政"];
+let s=init(), historyLog=[],m=0,u=5;
+const year=i=>i===0?"元年":"第 "+(5*i+1)+" 年";
+function pop(name,html){
+ id("dt").textContent=name;id("dc").innerHTML=html;if(!id("modal").open)id("modal").showModal();id("modal").scrollTop=0;
+}
+const closeModal=()=>id("modal").close();
+id("close").onclick=closeModal;
+id("modal").onclick=e=>{if(e.target===id("modal")&&e.clientX!==0){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeModal()}};
+const rules=`<h3>你是新朝的执政者</h3>
+<p>你刚废了前朝的世袭船牌。现在手中只有 4 艘官船、2 艘散船，第一批粮就差了 4 船。临川一任五年，六次签发诏令，分别代表每任最紧张的一次粮运。先选补缺方式，再决定剩下的钱办什么事。切换选项会预演结果，签发才生效。点“旧诏”可以从任意一期改写历史。</p>
+<h3>一　发船之前</h3><p>库银每期增加 5。先让世席装船，然后派固定的 4 艘官船，最后每花 1 银雇 1 艘散船，直到够用或没钱。岸户余粮每期增加 2，最多 14。城仓与岸户分开，最多存 6。</p>
+<h3>二　谁来补缺</h3><p><b>世席</b>　船帮补一船，子孙就有一个优先装货的席位。每席每期向岸户收 1 粮，签约当期就收。赎席从下期起停收。</p><p><b>越船</b>　借一船签一份外契，船走契留。期初外契达到 6 份，越国取得终审权，通商增加 2 银，岸户多付 1 粮。重议到 6 份以下时下期恢复澜廷终审。</p><p><b>民役</b>　每补一船用去岸户 2 粮当量，代表离田误工。<br><b>城仓</b>　每份存粮补一船，当期不够就失守。补仓赶不上本期。</p>
+<h3>三　政令与迁居</h3><p>每任能办一件事，或将钱留到下一任。赎席一次赎最多 2 个旧席，每席 2 银，其中 1 户转散运。重议外契一次收回最多 4 份。只能处理本期以前签的约。</p>
+<p>余粮低于 5，一户散船离开。若至少两艘原有散船未获雇用，再走一户。有人迁走后才加入新船。余粮不足以维持生计（≤ 0）则当期失败。</p>
+<h3>四　封江</h3><p>第 31 年交班。没有新约、临时民役、额外通商银或施政机会，仍收 5 银并且要付旧账。用现有船和城仓补足 12 船，让岸户余粮至少剩 5。达成后，外契满 6 为「两岸共治」，否则世席满 4 为「漕商立国」，其余为「澜廷自持」。三个结局均算过关。</p>
+<p>这是《山河旧契》的一城推演。船帮和邻国按固定条件报价，数字只用于展示制度如何延续。记录仅保留在本次打开的页面里，刷新后重置。</p>`;
+id("help").onclick=()=>pop("临川三十年 · 章程",rules);
+id("trace").onclick=()=>pop("推演口径",`<h3>四种数，分开看</h3><p>库银付给散船船户，世席的供养由沿江岸户缴给船帮。银和粮从一个人手上转到另一个人手上，不能全部算作社会损耗。征发造成的误工才会直接减少可用余粮。船帮获得的收入与越国提供临时船只的支出，在本局中不另设账本。</p><p>“撤席试算”只假设船帮在封江当天拒绝出航，其他条件沿用当时状态。它衡量当天的替代能力，无法说明给你十年过渡后还会差多少船。</p><p>故事、情景和数字均为原创。推演只覆盖粮运、家庭负担、契约传承与交接，完整战役中的对手谈判、人物与战争见设计案。</p>`+rules);
+function story(){
+ if(s.i===0)return "你刚废了世袭船牌。沈渡却愿连夜发船，只求一句准话。“明年，我女儿还能来这儿接活吗？”";
+ const prev=historyLog.at(-1);
+ if(s.i===5)return "这是你最后一次签字。下一任接手时河口封闭，越船和临时民役都靠不住。给他留几艘船，或留几仓粮？";
+ if(s.r<5)return "岸边新贴出几张卖船告示。仓吏提醒，余粮不足 5，散户就会迁走。库里再多的银子，也得先有人愿意跑船。";
+ if(s.i===3&&s.h)return "沈禾已接过父亲的船牌。她带着一册航图来见你。“我能教外姓孩子。将来你还认不认我家的席？”";
+ if(s.w>=6)return "越国判下第一宗货损，商户拿到赔款，通商多收了银。临川依旧挂着你的旗，码头纠纷却由越国终审。";
+ if(prev.out)return "邻港收留了本地流出的散船。有人想回来，但只要两个空位长期接不到活，就又会有一户离开。";
+ if(s.h&&s.i===1)return "粮如期到了。船帮把你盖过印的文书交给了子女。今天他们先装船，岸户仍得交粮。你愿花钱赎回旧席吗？";
+ if(s.i===2)return "枯水年到了。大船只能减载，临川需要十二船。上游催你先把粮送到，沿岸各家却要预留明年的种粮。";
+ if(s.i===4)return "外商在两岸之间选择能兑现判决的码头。越国愿意再借船。你离下次交接只剩两道政令了。";
+ return "粮船靠岸，有人领了船钱，有人问明年还有没有活干。趁这一任还有余力，可以留钱、培养新人，或者改写旧约。";
+}
+function frame(i,done=false){
+ id("years").innerHTML=need.map((v,j)=>`<div class="year ${i===j?'active':i>j?'done':''} ${j===6?'end':''}"><b>${j===6?'封江':years[j]}</b><span>${v} 船</span></div>`).join("");
+ id("undo").disabled=!historyLog.length;id("history").textContent="旧诏"+(historyLog.length?" "+historyLog.length:"");
+ id("reset").disabled=!historyLog.length&&u===5&&m===0;
+ id('trace').textContent=done?"查看推演口径 ↗":"推演口径 ↗";
+}
+function mapInfo(s,chosen=-1){
+ id("court").textContent=s.w>=6?"越国终审":"澜廷终审";
+ id("mwest").textContent=`官船 4 · 散船 ${s.f}`;
+ id("msouth").textContent=`船帮 ${s.h} 席`;
+ id("meast").textContent=`外契 ${s.w} 份`;
+ const p=chosen===0,y=chosen===1;
+ id("guildpath").style.opacity=p||s.h?"1":".32";id("gboat").style.opacity=p||s.h?"1":"0";
+ id("seapath").style.opacity=y?"1":".32";id("sboat").style.opacity=y?"1":"0";
+}
+function fleet(b,forecast=false){
+ const mid=[...Array(b.h).fill(0),...Array(b.p).fill(1),...Array(b.f).fill(2),...Array(b.gap).fill(3)];
+ return `<div class="boats">${mid.map(k=>`<div class="s${k}">${["世","官","散",forecast?"仓":"缺"][k]}</div>`).join("")}</div>`;
+}
+function metrics(a,b,head="本期账目",sub="期初 → 执行后"){
+ return `<div class="row"><h3>${head}</h3><span class="small">${sub}</span></div><div class="metricbox">`+
+ [["t","库银"],["r","岸户余粮"],["g","城仓"],["h","世袭船席"],["f","散船"],["w","外契"]].map(([k,label])=>`<div class="metric"><span>${label}</span><b>${a[k]}${b?`<i>→</i><b class="${k==='r'&&b.r<5||b[k]<0?'warn':a[k]!==b[k]?'change':''}">${b[k]<0?"缺"+(-b[k]):b[k]}</b>`:""}</b></div>`).join("")+"</div>";
+}
+function card(group,v,title,detail,on,enabled=true,price=""){
+ return `<button data-${group}="${v}" class="card" aria-pressed="${on}" ${enabled?'':'disabled'}><strong>${price?`<span class="fee">${price}</span>`:""}<i class="radio"></i>${title}</strong><small>${detail}</small></button>`;
+}
+function outcomeText(s,res){
+ const {q,fail,next:n,out}=res;
+ if(fail==="grain")return `城仓只有 ${s.g}，无法补上 ${q.d} 船。补仓在卸粮之后，救不了这次缺口。`;
+ if(fail==="bank")return `余粮已耗尽${n.r<0?"，还短 "+(-n.r)+" 粮":""}。本期签发后，沿岸停运。`;
+ let notes=[];
+ if(q.z)notes.push(`当期立 ${q.z} 席，今后子孙优先装船。`);
+ if(q.y)notes.push(`越船用完即走，留下 ${q.y} 份外契。`);
+ if(q.x)notes.push(`岸户离田误工，额外耗去 ${q.x*2} 粮。`);
+ if(q.d)notes.push(`本期以存粮抵 ${q.d} 船，城仓要留给下一任。`);
+ if(out)notes.push(`${res.hungry&&res.idle?"余粮紧、散船闲置":res.hungry?"岸户余粮低于 5":"至少两艘散船闲置"}，${out} 户转往别港。`);
+ if(!q.b.a&&n.w>=6)notes.push("下期越国取得终审权。");
+ if(q.b.a&&n.w<6)notes.push("下期由澜廷收回终审权。");
+ if(n.i===6){const e=assess(n);notes.push(`交接预计可供 ${e.deliv} 船，岸户${e.r<0?"缺 "+(-e.r):"余 "+e.r} 粮。`)}
+ else if(!out)notes.push(`下期需 ${need[n.i]} 船，${port(n).gap?"预计缺 "+port(n).gap+" 船":"本地可供足"}。`);
+ return notes.join("");
+}
+function render(focus=""){
+ const b=port(s);if(!b.gap)m=3;
+ const q=policy(s,m),list=acts(q,s);
+ if(!list[u][3]||list[u][1]>b.t)u=5;
+ const res=step(s,m,u),n=res.next;
+ frame(s.i);mapInfo(s,b.gap?m:-1);
+ id("lead").innerHTML=`<div class="row"><div class="kicker">${year(s.i)}　/　${era[s.i]}</div><span class="small">六任之后，封江验政</span></div><h2>${b.gap?`临川还缺 <span class="cr">${b.gap}</span> 船粮`:"粮船已齐，余银何用？"}</h2><p>${story()}</p>`;
+ id("ship").innerHTML=`<div class="row"><h3>本期粮运</h3><span class="small">已排 ${b.n-b.gap} 船　/　需 ${b.n} 船</span></div>`+fleet(b)+`<div class="expl">先用世席 ${b.h}，再用官船 ${b.p}，雇散船 ${b.f}。${s.f>b.f?"另有 "+(s.f-b.f)+" 艘散船未出航。":"每艘散船 1 银。"}</div>`;
+ id("books").innerHTML=metrics(s,n);
+ const opt=b.gap?`<div class="options" id="gap">`+[
+  `岸户每期多交 ${b.gap} 粮`,
+  `临借，外契增加 ${b.gap} 份`,
+  `岸户本期耗 ${b.gap*2} 粮`,
+  `取 ${b.gap} 份存粮，${s.g<b.gap?"还差 "+(b.gap-s.g)+" 份":"仓中剩 "+(s.g-b.gap)+" 份"}`
+ ].map((val,j)=>card("m",j,dock[j],val,m===j)).join("")+"</div>":`<div class="note">原有船队足以履约。这一任无须新增世席、借船、征役或动仓。${b.h?`旧约仍有效，岸户本期供养 ${s.h} 席。`:""}</div>`;
+ id("act").innerHTML=`<div class="top"><span class="num">壹</span><h3>${b.gap?`谁来补这 ${b.gap} 船？`:"本地船队照常发运"}</h3><span class="small">${s.w>=6?"越国终审":"满 6 契，越国终审"}</span></div>${opt}
+ <div class="top top2"><span class="num">贰</span><h3>本任再办一件事</h3><span class="small">可用 <b class="em">${b.t}</b> 银</span></div>
+ <div class="options" id="edicts">${list.map(([title,amt,desc,v],i)=>card("u",i,title,amt>b.t&&v?"尚缺 "+(amt-b.t)+" 银":desc,u===i,amt<=b.t&&v,amt?amt+" 银":i===5?"0 银":"")).join("")}</div>
+ <div class="note ${res.fail?"danger":""}" id="prediction" aria-live="polite"><b>${res.fail?"此令将败　":"签发预演　"}</b>${outcomeText(s,res)}</div>
+ <button class="cta ${res.fail?"red":""}" id="commit">${res.fail?"仍按此令执行":s.i===5?"签发末诏，交接验政":"签发诏令，交给下一任"}　→</button>
+ <p id="basis">库银　${s.t} ＋ 收入 ${b.tax} − 雇船 ${b.f} − 施政 ${res.fee} ＝ ${n.t}<br>岸粮　${s.r} ＋ 结余 2 − 供养 ${q.h}${q.x?" − 误工 "+2*q.x:""}${b.a?" − 外费 1":""}${u===3?" ＋ 减赋 4":""} ＝ ${n.r}${q.r0+(u===3?4:0)>14?"（上限）":""}</p>`;
+ id("act").querySelectorAll("[data-m]").forEach(el=>el.onclick=()=>{m=+el.dataset.m;render('[data-m="'+m+'"]')});
+ id("act").querySelectorAll("[data-u]").forEach(el=>el.onclick=()=>{u=+el.dataset.u;render('[data-u="'+u+'"]')});
+ id("commit").onclick=()=>commit(res,list[u][0]);
+ if(focus)document.querySelector(focus)?.focus({preventScroll:true});
+}
+function commit(res,label){
+ historyLog.push({s,m,u,label,...res});s=res.next;m=0;u=5;
+ if(res.fail||s.i===6)finish(res);else render();
+ window.scrollTo(0,0);
+}
+function before(idx){
+ const old=historyLog[idx];if(!old)return;
+ s=old.s;m=old.m;u=old.u;historyLog=historyLog.slice(0,idx);closeModal();render();window.scrollTo(0,0)
+}
+function clearGame(){s=init();m=0;u=5;historyLog=[];closeModal();render();window.scrollTo(0,0)}
+function startOver(){
+ pop("另起一局",`<p>清除本局诏令，回到废除世袭船牌的第一年。想保留开局，可以关闭此窗，点“旧诏”从中途改写。</p><button class="cta" id="again">从元年重开</button>`);
+ id("again").onclick=clearGame;
+}
+id("reset").onclick=startOver;
+id("undo").onclick=()=>before(historyLog.length-1);
+function showHistory(){
+ if(!historyLog.length)return pop("历任旧诏","<p>尚未签发诏令。每次签发都会在这里记下当时的缺口、选择和账目。可以从任意一期回到签发前。</p>");
+ pop("历任旧诏",`<p>回到某期将保留此前的决定，此后各期须重新签发。</p>`+historyLog.map((h,j)=>`<div class="record"><div class="row"><b>${year(j)}　${h.q.b.gap?dock[h.m]+h.q.b.gap+" 船":"照旧发船"} · ${h.label}</b><button class="minor" data-go="${j}">回到此期</button></div><p>库银 ${h.s.t} → ${h.next.t}　岸粮 ${h.s.r} → ${h.next.r}　城仓 ${h.s.g} → ${h.next.g}<br>世席 ${h.s.h} → ${h.next.h}　散船 ${h.s.f} → ${h.next.f}　外契 ${h.s.w} → ${h.next.w}</p><div class="small">${outcomeText(h.s,h)}</div></div>`).join(""));
+ id("dc").querySelectorAll("[data-go]").forEach(el=>el.onclick=()=>before(+el.dataset.go));
+}
+id("history").onclick=showHistory;
+function finish(res){
+ const fail=res.fail,j=fail?s.i-1:6, e=fail?null:assess(s), b=fail?res.q.b:e.b;
+ frame(j,true);mapInfo(fail?historyLog.at(-1).s:s);
+ if(fail){id("lead").innerHTML=`<div class="kicker">${year(j)}　/　任内失守</div><h2>${fail==="grain"?"临川断粮":"岸户弃渡"}</h2><p>${outcomeText(historyLog.at(-1).s,res)}</p>`;
+ id("ship").innerHTML=`<div class="row"><h3>最后一批粮</h3><span class="small">需 ${b.n} 船</span></div>`+fleet(b)+`<div class="expl">本地船队可供 ${b.n-b.gap} 船，${b.gap?"缺口 "+b.gap+" 船。":"船已齐备，岸上却已无力供养。"}</div>`;
+ id("books").innerHTML=metrics(historyLog.at(-1).s,s,"末任账目");
+ }else{
+ const title={自主:"澜廷自持",漕商:"漕商立国",共治:"两岸共治",离散:"有粮无户",缺粮:"封江断粮"}[e.type];
+ const desc={自主:"大部分粮不靠世席也可以送达，货损仍在临川审理。下一任能在一张相对宽松的契书上落笔。",漕商:"船帮守约，临川度过封江。你保住了城，也留下一个后人必须认真谈判的伙伴。",共治:"临川升着澜旗，越国的判决在码头生效。两岸的分工经受住了一次封江。",离散:"粮船确实到了。沿岸家庭却已无法继续承担下一季的供养。",缺粮:"旧船与储粮没能填上缺口。越船回不了港，临时征发也赶不上粮期。"}[e.type];
+ id("lead").innerHTML=`<div class="kicker">第 31 年　/　${e.pass?"交接成功":"交接未成"}</div><h2>${title}</h2><p>${desc}</p>`;
+ id("ship").innerHTML=`<div class="row"><h3>封江粮运</h3><span class="small">送达 ${e.deliv}　/　需 12</span></div>`+fleet(b,true)+`<div class="expl">世席 ${b.h} 船，官船 ${b.p}，散船 ${b.f}。${b.gap?"需动仓 "+b.gap+" 份，实取 "+e.store+" 份。":"不必动用城仓。"}</div>`;
+ const shipSlots=id("ship").querySelectorAll(".s3");shipSlots.forEach((v,j)=>{if(j>=e.store)v.textContent="缺"});
+ id("books").innerHTML=metrics(s,{...s,t:b.t,g:s.g-e.store,r:e.r},"封江结算","旧朝移交 → 新朝履约");
+ }
+ const first=historyLog.find(h=>h.q.z),foreign=historyLog.find(h=>h.next.w>=6);
+ const legacy=`<p class="prose">${first?`${year(first.s.i)}，你首次给船帮 ${first.q.z} 个世袭席位。${s.h?"现在仍有 "+s.h+" 个席位要供养。":"你把世席全部赎回。"} `:"你没有授出过世袭船席。"}${foreign?`${year(foreign.s.i)}签发诏令后，外契首次达到 ${foreign.next.w} 份。`:`你始终保留着临川的货损终审权。`}</p>`;
+ const advice=fail?(fail==="grain"?"先用别的方式补缺，趁上一任还有余银时补仓。":"旧席每期都收粮。可以减免岸赋，或提前赎回一部分旧席，逐步培养散船。"):(e.deliv<12?"办船学后还得留够银钱雇船。若只差一两船，可以提前备仓。":e.r<5?"把一任的银子退给岸户，或先赎回旧席再留足替代运力。":e.independent<12?"新朝若要改制，可以先留住愿意转做散运的船户，再分批赎回旧席。":"船帮停航这一天可以扛过。若靠的是城仓，第二次封江之前还要想办法补仓。");
+ const after=fail?`<div class="outcome"><strong>${s.t} 银留在国库</strong>${fail==="grain"?"关口关闭时，存银无法立即变成已送达的粮。":"岸户已经断粮。回到旧诏，看看哪一任还有余力减赋。"}</div>`:
+ `<div class="outcome"><strong>交接时的两项承诺</strong><div class="row"><span>供粮　<b class="bigdim">${e.deliv}</b> / 12</span><span>余粮　<b class="bigdim">${e.r}</b> / 5</span></div><div class="small">货损终审权归${b.a?"越国":"澜廷"}。封江当年没有额外通商银。</div></div>
+ <div class="verdict"><h3>突然废除世席，还能供几船粮？</h3><p class="prose">假设船帮不再出船，保留相同的散船、库银和城仓，重算同一次封江。${s.h?"":"目前没有世席可撤。"}新朝可供 <b class="cr">${e.independent} 船</b>${e.independent<12?"，离目标还差 "+(12-e.independent)+" 船。":"，满足这次需求。"}</p></div>`;
+ id("act").innerHTML=`<div class="top"><span class="num">终</span><h3>你留给后人的选择</h3></div>${legacy}${after}<div class="note">${advice}</div>
+ <button class="cta" id="look">从一纸旧诏改写结局　→</button><div class="replay"><button class="minor" id="back">撤回末诏</button><button class="minor" id="newgame">再起一局</button></div>`;
+ id("look").onclick=showHistory;id("back").onclick=()=>before(historyLog.length-1);id("newgame").onclick=startOver;
+}
+render();
+})();
+</script>
+</body>
+</html>
